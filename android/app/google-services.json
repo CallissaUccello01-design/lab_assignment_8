@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "18351845768",
+    "project_id": "lab-assignment-8-cceff",
+    "storage_bucket": "lab-assignment-8-cceff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18351845768:android:7c62cec68aa55842aa8a3d",
+        "android_client_info": {
+          "package_name": "com.example.lab_assignment_8_firebase_database"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "18351845768-ihhmi8td8badc7sua4qvdl2nbubes8vm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCa9LkDmY_QwyRVBCGAFaCpcowRoX2hQdI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "18351845768-ihhmi8td8badc7sua4qvdl2nbubes8vm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "18351845768-0p5odqojt1q2aj6fsnavgebpsej1vh4b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.labAssignment8FirebaseDatabase"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
